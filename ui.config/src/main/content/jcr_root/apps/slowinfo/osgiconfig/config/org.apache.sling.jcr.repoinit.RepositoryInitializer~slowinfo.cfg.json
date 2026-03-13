@@ -1,0 +1,29 @@
+{
+    "scripts": [
+
+        "create path (cq:Page) /content/slowinfo",
+        "create path (cq:PageContent) /content/slowinfo/jcr:content",
+
+        "create path (cq:Page) /content/slowinfo/en",
+        "create path (cq:PageContent) /content/slowinfo/en/jcr:content",
+
+        "create path (cq:Page) /content/slowinfo/en/news",
+        "create path (cq:PageContent) /content/slowinfo/en/news/jcr:content",
+
+        "create path (sling:OrderedFolder) /content/slowinfo/en/news/archive",
+
+        "create path (sling:OrderedFolder) /content/slowinfo/authors",
+
+        "create path (sling:OrderedFolder) /content/dam/slowinfo",
+        "create path (nt:unstructured) /content/dam/slowinfo/jcr:content",
+        "set properties on /content/dam/slowinfo/jcr:content\n  set cq:conf{String} to /conf/slowinfo\n  set jcr:title{String} to \"slowinfo Assets\"\nend",
+
+        "create service user slowinfo-content-reader",
+        "create service user slowinfo-content-writer",
+
+        "set ACL for slowinfo-content-reader\n allow jcr:read on /content/slowinfo\nend",
+
+        "set ACL for slowinfo-content-writer\n allow jcr:read on /content/slowinfo\n allow jcr:write on /content/slowinfo\nend"
+
+    ]
+}

@@ -1,0 +1,6 @@
+{
+  "user.mapping": [
+    "slowinfo.core:content-reader=slowinfo-content-reader",
+    "slowinfo.core:content-writer=slowinfo-content-writer"
+  ]
+}

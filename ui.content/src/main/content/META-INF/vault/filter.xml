@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/slowinfo" mode="merge"/>
+    <filter root="/content/slowinfo" mode="merge"/>
+    <filter root="/content/dam/slowinfo" mode="merge">
+        <exclude pattern="/content/dam/slowinfo(/.*)?"/>
+        <include pattern="/content/dam/slowinfo/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/slowinfo/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/slowinfo" mode="merge"/>
+</workspaceFilter>

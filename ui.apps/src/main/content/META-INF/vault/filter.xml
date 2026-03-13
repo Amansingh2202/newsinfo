@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/slowinfo/clientlibs"/>
+    <filter root="/apps/slowinfo/components"/>
+    <filter root="/apps/slowinfo/i18n"/>
+</workspaceFilter>
